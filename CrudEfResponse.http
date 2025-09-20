@@ -1,0 +1,6 @@
+@CrudEfResponse_HostAddress = http://localhost:5217
+
+GET {{CrudEfResponse_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
